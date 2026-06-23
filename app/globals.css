@@ -1,26 +1,45 @@
 @import "tailwindcss";
 
+@variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Light Mode (Soft Cream background, Golden/Bronze accents) */
+  --bg-primary: #FAF6F0;       /* Warm soft cream */
+  --bg-secondary: #F3ECE0;     /* Slightly darker cream for cards */
+  --text-primary: #2C2620;     /* Warm dark espresso text */
+  --text-secondary: #706558;   /* Muted brown-gray */
+  --brand-gold: #C59B27;       /* Antique gold */
+  --brand-gold-hover: #A07D1C; /* Darker gold hover */
+  --border-color: #EADEC9;     /* Cream-gold border */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.dark {
+  /* Dark Mode (Sleek deep obsidian navy, premium bright gold accents) */
+  --bg-primary: #0B0F19;       /* Deep slate obsidian */
+  --bg-secondary: #111827;     /* Dark cards background */
+  --text-primary: #F3F4F6;     /* Pure off-white text */
+  --text-secondary: #9CA3AF;   /* Muted gray */
+  --brand-gold: #F1C40F;       /* Vibrant neon-gold */
+  --brand-gold-hover: #F39C12; /* Warm gold hover */
+  --border-color: #1F2937;     /* Dark borders */
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@theme {
+  --font-sans: var(--font-sans), system-ui, -apple-system, sans-serif;
+  
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-brand-gold: var(--brand-gold);
+  --color-brand-gold-hover: var(--brand-gold-hover);
+  --color-border-custom: var(--border-color);
+}
+
+@layer base {
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }
