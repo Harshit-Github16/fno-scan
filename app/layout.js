@@ -21,7 +21,7 @@ export default function RootLayout({ children }) {
       <body className="antialiased font-sans bg-bg-primary text-text-primary transition-colors duration-300 min-h-screen flex flex-col">
         <ThemeProvider>
           <Header />
-          <main className="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+          <main className="flex-1 w-full">
             {children}
           </main>
           <Footer />

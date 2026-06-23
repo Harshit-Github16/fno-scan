@@ -13,14 +13,8 @@ export default function Header() {
 
   const navigation = [
     { name: 'Option Chain', href: '/option-chain' },
-    { name: 'Scanner', href: '/scanner' },
-    { name: 'PCR', href: '/pcr' },
-    { name: 'Max Pain', href: '/max-pain' },
-    { name: 'Support & Resistance', href: '/support-resistance' },
-    { name: 'India VIX', href: '/india-vix' },
-    { name: 'Expiry Analysis', href: '/expiry-analysis' },
-    { name: 'F&O Stocks', href: '/fno-stocks' },
-    { name: 'OI Analysis', href: '/oi-analysis' },
+    { name: 'Gift Nifty', href: '/gift-nifty' },
+    { name: 'FII-DII Data', href: '/fii-dii' },
   ];
 
   return (
